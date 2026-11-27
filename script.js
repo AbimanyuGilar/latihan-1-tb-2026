@@ -1,22 +1,21 @@
-// EVENT LISTENER HAMBURGER MENU
+// Mengambil elemen tombol menu dan daftar menu mobile berdasarkan ID
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
 
-// 1. Logika Klik Tombol Hamburger (Buka / Tutup Menu)
-menuBtn?.addEventListener('click', (event) => {
-  event.stopPropagation();
-  const isClosed = mobileMenu.classList.contains('hidden');
-  mobileMenu.classList.toggle('hidden');
-  mobileMenu.classList.toggle('flex');
-  menuBtn.setAttribute('aria-expanded', isClosed);
-  menuBtn.classList.toggle('active');
+// 1. Buka / tutup menu mobile saat tombol diklik
+menuBtn.addEventListener("click", function () {
+  mobileMenu.classList.toggle("hidden");
 });
 
-// 2. Tutup Menu Otomatis Saat Salah Satu Tautan Navigasi Diklik
-mobileMenu?.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden');
-    mobileMenu.classList.remove('flex');
-    menuBtn?.classList.remove('active');
-    menuBtn?.setAttribute('aria-expanded', 'false');
+// 2. Tutup menu mobile otomatis saat salah satu link menu diklik
+const mobileLinks = mobileMenu.querySelectorAll("a");
+mobileLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    mobileMenu.classList.add("hidden");
   });
 });
 
+// =========================================================
+// AREA KREASI JAVASCRIPT TAMBAHAN (UNTUK CHALLENGE)
+// Tulis kode JavaScript tambahan kamu di bawah baris ini
+// =========================================================
