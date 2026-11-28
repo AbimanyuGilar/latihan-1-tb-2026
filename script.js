@@ -16,6 +16,5 @@ mobileLinks.forEach(function (link) {
 });
 
 // =========================================================
-// AREA KREASI JAVASCRIPT TAMBAHAN (UNTUK CHALLENGE)
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
